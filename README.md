@@ -1,4 +1,6 @@
-# 🌊 Water Body Monitoring System
+# Pani-path
+
+## 🌊 Water Body Monitoring System
 
 🔍 **Real-time monitoring of water bodies using satellite and hardware sensors, with a user-friendly web interface for data visualization.**
 
